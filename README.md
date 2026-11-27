@@ -20,6 +20,7 @@ AI engineer who puts systems into production and answers for the business result
 
 | Repository | What it does | Stack |
 |---|---|---|
+| [**emporio-musica-agent-evals**](https://github.com/thiagogardev/emporio-musica-agent-evals) | The same customer service agent, now measured: 75 test conversations with answers derived from the data, a judge model checked against known verdicts, Precision@K for the catalog search. The evaluation found two real defects, both fixed | Python, Claude API |
 | [**agente-emporio-musica**](https://github.com/thiagogardev/agente-emporio-musica) | Customer service agent with a hand-written tool-calling loop: policy manual in context, five tools over the store data, identity check before showing an order. 34 tests that run without calling the model | Python, Claude API |
 | [**agentes-rede-streaming**](https://github.com/thiagogardev/agentes-rede-streaming) | Architecture of six agents that forecast demand peaks on a streaming network and prepare capacity before them: quantile forecasting, optimization, RAG and GraphRAG, human approval by stages | LangGraph, Spark, Databricks |
 | [**icms-st-dados**](https://github.com/thiagogardev/icms-st-dados) | Brazil's ICMS tax-substitution rules as open data, with the validity of each wording and the SHA-256 of every source read. 79 tests in CI | Python |
