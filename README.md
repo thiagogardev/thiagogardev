@@ -16,6 +16,7 @@ AI engineer who puts systems into production and answers for the business result
 - **In-house ERP** that replaced SAP Business One: quotes with ICMS ST tax calculation, e-invoices, finance, purchasing and inventory, used every day by the team.
 - **[Tax legislation monitor](https://garofalodeveloper.com/en/cases/icms-st.html)** in Python: collects 37 official sources and alerts when a rule changes.
 - **[Infrastructure](https://garofalodeveloper.com/en/cases/infraestrutura.html)**: from a ransomware attack to three clouds in five days, with hourly immutable backups and tested restores.
+- **[Security and governance](https://garofalodeveloper.com/en/cases/seguranca-governanca.html)**: audited 13 AI-built applications against the 8 most common attacks in one day with six parallel subagents, fixed a critical flaw the same day, shipped the fixes everywhere, shut down a forgotten compromised server and turned it into a weekly, monthly and quarterly governance routine.
 
 #### Open source
 
