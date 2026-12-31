@@ -1,6 +1,6 @@
 ### Thiago Garofalo · AI Engineer · Forward Deployed
 
-AI engineer who puts systems into production and answers for the business result. Before the code came 25 years running industrial B2B companies, and that is where the problems I solve with AI come from: the side of the person who decides.
+AI engineer who puts systems into production and answers for the business result. Before the code came 22 years running industrial B2B companies, and that is where the problems I solve with AI come from: the side of the person who decides.
 
 **Claude API · MCP · RAG · evals in production · TypeScript · Python**
 
